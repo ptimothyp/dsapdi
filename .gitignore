@@ -1,0 +1,34 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+a.out
+
+# Libraries
+*.lib
+*.a
+*.so
+*.dll
+
+# Debugging files
+*.dbg
+*.dSYM/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+
+# Build directories
+build/
+bin/
+obj/
+
+# Other temporary files
+*.log
+*.tmp
